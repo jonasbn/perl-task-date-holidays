@@ -2,6 +2,8 @@ Changes file for Task-Date-Holidays
 
 HEAD
 
+- Corrected tests for Date::Holidays::FR and Date::Holidays::SK, which now require a year, since Date::Easter 1.29
+
 - Added Date::Holidays::US for evaluation
 
 0.12 2022-07-08 Bug fix release, update not required

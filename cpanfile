@@ -35,4 +35,5 @@ on 'test' => sub {
     requires 'Test::Class';   
     requires 'Test::Fatal';
     requires 'Date::Holidays';
+    requires 'Date::Easter', '1.29';
 };
