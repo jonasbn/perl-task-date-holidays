@@ -761,7 +761,7 @@ sub test_us_federal : Test(8) {
 sub test_us : Test(2) {
     SKIP: {
         eval { require Date::Holidays::US };
-        skip "Date::Holidays::US not installed", 8 if $@;
+        skip "Date::Holidays::US not installed", 2 if $@;
 
         ok(Date::Holidays::US->can('holidays') );
         ok(Date::Holidays::US->can('is_holiday') );
@@ -789,10 +789,10 @@ sub test_ua : Test(5) {
 
 sub test_norway_and_denmark_combined : Test(6) {
     SKIP: {
-        eval { load Date::Holidays::DK };
+        eval { require Date::Holidays::DK };
         skip "Date::Holidays::DK not installed", 6 if ($@);
 
-        eval { load Date::Holidays::NO };
+        eval { require Date::Holidays::NO };
         skip "Date::Holidays::NO not installed", 6 if ($@);
 
         my $dh = Date::Holidays->new( countrycode => 'dk' );
