@@ -34,3 +34,4 @@ markdownlint
 pyspelling
 yaml
 skippable
+CPAN
