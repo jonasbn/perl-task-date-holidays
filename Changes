@@ -4,6 +4,8 @@ HEAD
 
 - Added Date::Holidays::US for evaluation
 
+- Corrected the test count for Date::Holidays::US and enabled the combined Norway and Denmark test
+
 0.12 2022-07-08 Bug fix release, update not required
 
 - Corrected tests, which had not been updated accordingly
