@@ -397,8 +397,8 @@ sub test_fr : Test(6) {
         ok( my $dh = Date::Holidays->new( countrycode => 'fr' ),
             'Testing Date::Holidays::FR' );
 
-        ok($dh->holidays(),
-            'Testing holidays with no arguments for Date::Holidays::FR');
+        dies_ok { $dh->holidays() }
+            'Testing holidays with no arguments for Date::Holidays::FR';
 
         ok($dh->holidays( year => 2017 ),
             'Testing holidays with argument for Date::Holidays::FR');
@@ -663,8 +663,8 @@ sub test_sk : Test(6) {
         ok( my $dh = Date::Holidays->new( countrycode => 'sk' ),
             'Testing Date::Holidays::SK' );
 
-        ok( $dh->holidays(),
-            'Testing holidays without argument for Date::Holidays::SK' );
+        dies_ok { $dh->holidays() }
+            'Testing holidays without argument for Date::Holidays::SK';
 
         ok( $dh->holidays( year => 2018 ),
             'Testing holidays with argument for Date::Holidays::SK' );
